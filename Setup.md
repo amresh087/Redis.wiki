@@ -39,4 +39,21 @@
 
 ***
 
+## Publisher and Subscriber
+subscribe "chanelname"
+
+ example
+
+subscribe "amreshchanel"
+
+publish "chanel name" "message"
+
+example
+
+publish "amreshchanel" "hello amresh how are you"
+
+
+
+***
+
 
