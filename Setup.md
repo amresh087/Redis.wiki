@@ -9,31 +9,34 @@
 
 3. Run the redis-server.exe using the local configuration
 
-cd c:\redis
+    cd c:\redis
 
-redis-server.exe redis.windows.conf
+    redis-server.exe redis.windows.conf
 ***
 
 
 4. Run redis-cli.exe to connect to your redis instance
 
-  cd c:\redis
+    cd c:\redis
 
-redis-cli.exe
+    redis-cli.exe
 ***
 
 
 5. Start playing with redis :)
 
-redis 127.0.0.1:6379> SET foo bar
-OK
-redis 127.0.0.1:6379> KEYS *
-1) "foo"
-redis 127.0.0.1:6379> GET foo
-"bar"
-redis 127.0.0.1:6379>
+    redis 127.0.0.1:6379> SET foo bar
+    OK
+
+    redis 127.0.0.1:6379> KEYS *
+
+      1) "foo"
+    
+    redis 127.0.0.1:6379> GET foo
+
+   "bar"
+   redis 127.0.0.1:6379>
+
 ***
 
 
-
-***
