@@ -68,3 +68,7 @@ publish "amreshchanel" "hello amresh how are you"
 ## Set cache size and policy for algorithem for which is mostlly used and which is needed delete
 
 redis-server --maxmemory 10mb --maxmemory-policy allkeys-lru
+
+for windows
+
+redis-server.exe --maxmemory 10mb --maxmemory-policy allkeys-lru
