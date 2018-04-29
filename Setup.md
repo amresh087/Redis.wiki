@@ -63,3 +63,8 @@ publish "amreshchanel" "hello amresh how are you"
 * **@Caching :** Regroups multiple cache operations to be applied on a method
 * **@CacheConfig :** Shares some common cache-related settings at class-level
 * **@EnableCaching :** Configuration level annotation, enables Caching
+
+
+## Set cache size and policy for algorithem for which is mostlly used and which is needed delete
+
+redis-server --maxmemory 10mb --maxmemory-policy allkeys-lru
